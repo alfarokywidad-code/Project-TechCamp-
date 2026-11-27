@@ -55,7 +55,6 @@ export default function TrackCard({ track }) {
             <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
               <CheckCircle2
                 className="w-4 h-4 text-blue-700 shrink-0 mt-0.5"
-                aria-hidden="true"
               />
               <span>{item}</span>
             </li>
@@ -68,7 +67,7 @@ export default function TrackCard({ track }) {
           className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-blue-50 hover:bg-blue-800 text-blue-900 hover:text-white font-semibold text-sm py-3 px-4 transition-colors cursor-pointer min-h-[44px]"
         >
           <span>Select {track.title}</span>
-          <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          <ArrowUpRight className="w-4 h-4"/>
         </button>
       </div>
     </article>

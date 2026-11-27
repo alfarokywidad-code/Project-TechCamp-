@@ -15,7 +15,6 @@ export default function Home() {
                 />
                 {/* Background Overlay */}
                 <div
-                    aria-hidden="true"
                     className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/92 via-blue-950/85 to-slate-900/75"
                 />
                 {/* Main Content */}
@@ -26,7 +25,6 @@ export default function Home() {
                         <div className="inline-flex items-center gap-2 rounded-full bg-blue-500/20 border border-blue-300/30 px-4 py-1.5 text-xs sm:text-sm font-semibold text-blue-100 mb-6 backdrop-blur-xs">
                             <ShieldCheck
                                 className="w-4 h-4 text-blue-300"
-                                aria-hidden="true"
                             />
 
                             <span>
@@ -53,18 +51,16 @@ export default function Home() {
                             <span className="inline-flex items-center gap-2 font-medium">
                                 <Calendar
                                     className="w-5 h-5 text-blue-300"
-                                    aria-hidden="true"
                                 />
                                 March 14-16, 2026
                             </span>
 
-                            <span className="hidden sm:inline text-slate-500" aria-hidden="true">
+                            <span className="hidden sm:inline text-slate-500">
                                 ·
                             </span>
                             <span className="inline-flex items-center gap-2 font-medium">
                                 <MapPin
                                     className="w-5 h-5 text-blue-300"
-                                    aria-hidden="true"
                                 />
                                 Brussels, Belgium
                             </span>
@@ -81,7 +77,6 @@ export default function Home() {
                                 <span>Register Now</span>
                                 <ArrowRight
                                     className="w-5 h-5"
-                                    aria-hidden="true"
                                 />
                             </Button>
                         </div>
@@ -94,7 +89,6 @@ export default function Home() {
             {/* section for tracks */}
             <section
                 id="tracks"
-                aria-labelledby="tracks-heading"
                 className="py-20 bg-slate-50 scroll-mt-20"
             >
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

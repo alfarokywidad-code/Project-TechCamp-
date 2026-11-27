@@ -79,15 +79,30 @@ export function MyProvider({ children }) {
             };
         }
     });
-
+    const [user, setUser] = useState(() => {
+        try {
+            const saved = localStorage.getItem('ailaw_user');
+            return saved ? JSON.parse(saved) : null;
+        } catch {
+            return null;
+        }
+    });
     useEffect(() => {
         localStorage.setItem('ailaw_registration', JSON.stringify(registration));
     }, [registration]);
 
+    useEffect(() => {
+        if (user) {
+            localStorage.setItem('ailaw_user', JSON.stringify(user));
+        } else {
+            localStorage.removeItem('ailaw_user');
+        }
+    }, [user]);
 
     return (
         <MyContext.Provider
             value={{
+                user,
                 registration,
                 setRegistration,
             }}
