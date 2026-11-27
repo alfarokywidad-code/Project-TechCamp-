@@ -5,6 +5,7 @@ import Home from './pages/Home/Home';
 import { Routes, Route } from "react-router-dom";
 import Error from './pages/Error/Error';
 import Register from './pages/Register/register';
+import Success from './pages/Register/success';
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/success" element={<Success />} />
           <Route path="*" element={<Error />} />
         </Routes>
       </main>

@@ -64,7 +64,7 @@ export function MyProvider({ children }) {
                     fullName: '',
                     email: '',
                     phone: '',
-                    track: 'Web Development',
+                    track: '',
                     confirmed: false,
                     referenceCode: '',
                 };
@@ -73,7 +73,7 @@ export function MyProvider({ children }) {
                 fullName: '',
                 email: '',
                 phone: '',
-                track: 'Web Development',
+                track: '',
                 confirmed: false,
                 referenceCode: '',
             };
