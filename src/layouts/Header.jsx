@@ -41,7 +41,7 @@ export default function Header() {
             className="flex items-center gap-3 group focus-visible:outline-blue-700 rounded-lg"
             aria-label="AI & Law Summit 2026 Home"
           >
-            <div className="w-10 h-10 rounded-xl bg-blue-900 text-white flex items-center justify-center shadow-xs group-hover:bg-blue-800 transition-colors">
+            <div className="w-10 h-10 rounded-xl bg-blue-700 text-white flex items-center justify-center shadow-xs group-hover:bg-blue-800 transition-colors">
               <Scale className="w-5 h-5" aria-hidden="true" />
             </div>
             <div className="flex flex-col">

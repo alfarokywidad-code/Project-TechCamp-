@@ -18,7 +18,7 @@ export default function Footer() {
                   AI &amp; Law Summit 2026
                 </p>
                 <p className="text-xs text-blue-300 font-medium">
-                  TechCamp · Brussels
+                   Brussels 2026
                 </p>
               </div>
             </Link>
